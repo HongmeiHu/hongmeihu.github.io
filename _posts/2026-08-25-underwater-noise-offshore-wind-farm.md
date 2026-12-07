@@ -1,6 +1,6 @@
 ---
 title: "Temporal and spatial accumulation of underwater noise within an offshore wind farm"
-date: 2026-12-07
+date: 2026-09-01
 permalink: /underwater-noise-offshore-wind-farm/
 categories:
   - Research
