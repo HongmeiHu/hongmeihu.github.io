@@ -1,0 +1,13 @@
+---
+title: "Matlab Code and Results for the Manuscript Submitted to Acta Acustica'a Model Framework for Simulating Spatial Hearing of Bilateral Cochlear Implants Users'"
+collection: "publications"
+category: "Journal articles"
+date: "2023-01-01"
+venue: "Zenodo"
+authors: ["Hu, Hongmei", "Ausili, Sebastián A", "Williges, Ben", "Klug, Jonas", "Felsheim, Rebecca C", "Vickers, Deborah", "Dietz, Mathias"]
+citation: "<strong>Hu, Hongmei</strong>, Ausili, Sebastián A, Williges, Ben, Klug, Jonas, Felsheim, Rebecca C, Vickers, Deborah, Dietz, Mathias. Matlab Code and Results for the Manuscript Submitted to Acta Acustica'a Model Framework for Simulating Spatial Hearing of Bilateral Cochlear Implants Users'. <em>Zenodo</em>. 2023."
+permalink: "/publication/2023-matlab-code-and-results-for-the-manuscript-submitted-to-acta-acus"
+paperurl: ""
+---
+
+<strong>Hu, Hongmei</strong>, Ausili, Sebastián A, Williges, Ben, Klug, Jonas, Felsheim, Rebecca C, Vickers, Deborah, Dietz, Mathias. Matlab Code and Results for the Manuscript Submitted to Acta Acustica'a Model Framework for Simulating Spatial Hearing of Bilateral Cochlear Implants Users'. <em>Zenodo</em>. 2023.
