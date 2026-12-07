@@ -7,7 +7,7 @@ venue: "IEEE"
 authors: ["Hu, Hongmei", "Mohammadiha, Nasser", "Taghia, Jalil", "Leijon, Arne", "Lutman, Mark E.", "Wang, Shouyan"]
 citation: "<strong>Hu, Hongmei</strong>, Mohammadiha, Nasser, Taghia, Jalil, Leijon, Arne, Lutman, Mark E., Wang, Shouyan. Sparsity level in a non-negative matrix factorization based speech strategy in cochlear implants. <em>IEEE</em>. 2012."
 permalink: "/publication/2012-sparsity-level-in-a-non-negative-matrix-factorization-based-speec"
-paperurl: ""
+paperurl: "https://ieeexplore.ieee.org/document/6334078"
 ---
 
 <strong>Hu, Hongmei</strong>, Mohammadiha, Nasser, Taghia, Jalil, Leijon, Arne, Lutman, Mark E., Wang, Shouyan. Sparsity level in a non-negative matrix factorization based speech strategy in cochlear implants. <em>IEEE</em>. 2012.
