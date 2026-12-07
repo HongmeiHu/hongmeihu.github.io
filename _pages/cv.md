@@ -10,13 +10,13 @@ redirect_from:
 {% include base_path %} 
 
 # Education
-======
+
 - 2004–2008: PhD, Signal and Information Processing, Southeast University
 - 2000–2003: MSc, Measurement and Control, Jiangsu University
 - 1996–2000: BSc, Mechanical Design and Theory, Jiangsu University
 
 # Work experience
-======
+
 - **2013–Present:** Senior Research Fellow, University of Oldenburg
 - **2012–2013:** Associate Professor, Jiangsu University
 - **2010–2012:** Marie Curie Senior Research Fellow, University of Southampton
@@ -41,31 +41,32 @@ For citation information and additional publications, visit my
 ## Journal Articles
 
 {% for post in journal_pubs %}
-- **{{ post.date | date: "%Y" }}.** {{ post.title }}. {{ post.venue }}{% if post.paperurl %} ([DOI / paper]({{ post.paperurl }})){% endif %}
+- **{{ post.date | date: "%Y" }}.** {{ post.title }}. *{{ post.venue }}*{% if post.paperurl %} ([DOI / paper]({{ post.paperurl }})){% endif %}
 {% endfor %}
 
 ## Conference Papers
 
 {% for post in conference_pubs %}
-- **{{ post.date | date: "%Y" }}.** {{ post.title }}. {{ post.venue }}{% if post.paperurl %} ([Paper]({{ post.paperurl }})){% endif %}
+- **{{ post.date | date: "%Y" }}.** {{ post.title }}. *{{ post.venue }}*{% if post.paperurl %} ([DOI / paper]({{ post.paperurl }})){% endif %}
 {% endfor %}
+
 
 ## Book Chapters
 
 {% for post in book_pubs %}
-- **{{ post.date | date: "%Y" }}.** {{ post.title }}. {{ post.venue }}{% if post.paperurl %} ([Chapter]({{ post.paperurl }})){% endif %}
+- **{{ post.date | date: "%Y" }}.** {{ post.title }}. *{{ post.venue }}*{% if post.paperurl %} ([DOI / paper]({{ post.paperurl }})){% endif %}
 {% endfor %}
 
 ## Datasets and Software
 
 {% for post in dataset_pubs %}
-- **{{ post.date | date: "%Y" }}.** {{ post.title }}. {{ post.venue }}{% if post.paperurl %} ([Resource]({{ post.paperurl }})){% endif %}
+- **{{ post.date | date: "%Y" }}.** {{ post.title }}. *{{ post.venue }}*{% if post.paperurl %} ([DOI / paper]({{ post.paperurl }})){% endif %}
 {% endfor %}
 
 ## Other Publications
 
 {% for post in other_pubs %}
-- **{{ post.date | date: "%Y" }}.** {{ post.title }}. {{ post.venue }}{% if post.paperurl %} ([Paper]({{ post.paperurl }})){% endif %}
+- **{{ post.date | date: "%Y" }}.** {{ post.title }}. *{{ post.venue }}*{% if post.paperurl %} ([DOI / paper]({{ post.paperurl }})){% endif %}
 {% endfor %}
 
 
