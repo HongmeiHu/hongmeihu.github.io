@@ -33,7 +33,7 @@ The results highlight the importance of considering both wind turbine operation 
 
 ### Figure 7
 
-![Figure 7: From the published paper]({{ '/assets/img/figure7.png' | relative_url }})
+![Figure 7: From the published paper]({{ '/assets/img/JASA2026_fig7.jpeg' | relative_url }})
 
 *Figure 7. [Insert the original figure caption from the publication here.]*
 
