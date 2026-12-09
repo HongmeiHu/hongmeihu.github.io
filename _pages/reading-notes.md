@@ -5,8 +5,9 @@ permalink: /reading-notes/
 
 # Reading Notes
 
-{% assign notes = site.readingnotes | sort: "title" %}
+{% assign notes = site.readingnotes | sort: "date" | reverse %}
 
 {% for note in site.readingnotes %}
-- [{{ note.title }}]({{ note.url }})
+- {{ note.date | date: "%Y-%m-%d" }}:
+  [{{ note.title }}]({{ note.url }})
 {% endfor %}
