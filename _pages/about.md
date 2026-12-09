@@ -16,6 +16,8 @@ Between 2010 and 2012, I have held the position of Marie Curie Experienced Resea
 
 Since 2013 I have worked with a focus on CIs in several projects at the University of Oldenburg. During this time, I have developed an interaural electrode pairing research platform for bilateral CI users, including both psychoacoustic and electroencephalogram (EEG) measures with direct CI stimulation. Later, I investigated CI artifact rejection to measure high rate electrically evoked auditory steady state responses (eASSRs) in CI users. In the past five years, I further extended these techniques to measuring subcortical and multiple cortical responses simultaneously in one EEG recording session. Towards more ecologically valid measures, I investigated bilateral speech perception in bilateral CI users using room acoustics simulation. In the last two years, during the pandemic, I developed a model framework for simulating spatial hearing of bilateral CI users.
 
+My current research interests span both biomedical and environmental acoustics. On the biomedical side, I investigate ear-canal electrical stimulation and its applications in normal-hearing, single-sided deafness, and tinnitus populations. On the environmental acoustics side, I work on underwater acoustics and signal processing, focusing on underwater noise generation and propagation, offshore pile-driving noise, noise mitigation technologies, and environmental impact assessment for offshore renewable energy projects.
+
 
 # Links
 
