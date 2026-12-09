@@ -50,15 +50,18 @@ Therefore, Scholte waves are fundamentally linked to shear-wave motion in the se
 
 ### Wave Motion
 
-- https://www.acs.psu.edu/drussell/demos/waves/wavemotion.html
+- [Dan Russell - Wave Motion Animations](https://www.acs.psu.edu/drussell/demos/waves/wavemotion.html?authuser=0)
 
 ### Seismic Wave Animation
 
-- https://www.iris.edu/hq/inclass/animation/seismic_wave_motions4_waves_animated
+- [IRIS Seismic Wave Motions](https://www.iris.edu/hq/inclass/animation/seismic_wave_motions4_waves_animated)
 
 ### Scholte Wave Description
 
-- http://english.ioa.cas.cn/psk/200907/t20090708_22097.html
+- [Chinese Academy of Sciences - Introduction to Scholte Waves](http://english.ioa.cas.cn/psk/200907/t20090708_22097.html)
+
+
+
 
 ## Open Questions
 
