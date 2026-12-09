@@ -11,17 +11,26 @@ Pile-driving noise is generated through the interaction of the hammer, pile, wat
 A complete description requires considering both waterborne and seabed-related transmission paths.
 
 ## Waterborne Path
-
 Hammer
+
     ↓
+    
 Stress wave in pile
+
     ↓
+    
 Radial pile expansion
+
     ↓
+    
 Mach-wave radiation
+
     ↓
+    
 Waterborne sound
+
     ↓
+    
 Receiver
 
 Characteristics:
@@ -32,19 +41,29 @@ Characteristics:
 ## Seabed Path
 
 Hammer
+
     ↓
+    
 Pile vibration
+
     ↓
+    
 Soil deformation
+
     ↓
+    
 P-waves
 
 S-waves
 
 Scholte waves
+
     ↓
+    
 Reradiation into water
+
     ↓
+    
 Receiver
 
 Characteristics:
