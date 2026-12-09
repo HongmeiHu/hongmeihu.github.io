@@ -1,5 +1,6 @@
 ---
 title: "Rayleigh vs Scholte Waves"
+date: 2026-12-09
 ---
 
 # Rayleigh vs Scholte Waves
