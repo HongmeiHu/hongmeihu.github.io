@@ -1,5 +1,6 @@
 ---
 title: "Pile-Driving Sound Generation Mechanisms"
+date: 2026-12-09
 ---
 
 # Pile-Driving Sound Generation Mechanisms
