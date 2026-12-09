@@ -32,8 +32,8 @@ Characteristics:
 
 ## Comparison
 
-| Feature | Rayleigh | Scholte |
-|-----------|-----------|-----------|
+| Feature    | Rayleigh  | Scholte |
+|----------- |-----------|-----------|
 | Upper medium | Air | Water |
 | Lower medium | xx | Sediment |
 | Controlled by Vs | Yes | Yes |
