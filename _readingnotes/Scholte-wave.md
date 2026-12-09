@@ -1,5 +1,5 @@
 ---
-title: "Longitudinal and Transverse Wave Motion"
+title: "Scholte Waves"
 ---
 
 # Scholte Waves
