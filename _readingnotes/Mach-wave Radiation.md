@@ -1,6 +1,6 @@
 ---
 title: "Mach-wave Radiation"
-date: 2026-12-09
+date: 2025-12-09
 ---
 
 # Mach-wave Radiation
